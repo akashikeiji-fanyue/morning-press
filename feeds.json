@@ -6,9 +6,9 @@
     "category": "world"
   },
   {
-    "id": "global-news",
-    "name": "Global News World",
-    "url": "https://globalnews.ca/world/feed/",
+    "id": "meduza-en",
+    "name": "Meduza (Russia)",
+    "url": "https://meduza.io/rss/en",
     "category": "world"
   },
   {
@@ -24,22 +24,22 @@
     "category": "science"
   },
   {
-    "id": "sciencedaily",
-    "name": "ScienceDaily",
-    "url": "https://www.sciencedaily.com/rss/top.xml",
-    "category": "science"
-  },
-  {
-    "id": "caltech",
-    "name": "Caltech News",
-    "url": "https://www.caltech.edu/about/news/rss",
-    "category": "science"
-  },
-  {
     "id": "smithsonian",
     "name": "Smithsonian Magazine",
     "url": "https://www.smithsonianmag.com/rss/latest_articles/",
     "category": "culture"
+  },
+  {
+    "id": "automaton",
+    "name": "AUTOMATON",
+    "url": "https://automaton-media.com/feed/",
+    "category": "game"
+  },
+  {
+    "id": "4gamer",
+    "name": "4Gamer",
+    "url": "https://www.4gamer.net/rss/index.xml",
+    "category": "game"
   },
   {
     "id": "mit-ai",
@@ -52,17 +52,5 @@
     "name": "InfoQ",
     "url": "https://feed.infoq.com/",
     "category": "tech"
-  },
-  {
-    "id": "film-comment",
-    "name": "Film Comment",
-    "url": "https://www.filmcomment.com/feed/",
-    "category": "culture"
-  },
-  {
-    "id": "stereogum",
-    "name": "Stereogum",
-    "url": "https://www.stereogum.com/feed/",
-    "category": "culture"
   }
 ]
